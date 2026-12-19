@@ -1,0 +1,6 @@
+{
+  "appId": "io.github.jazzythinkercmd.gametheoryloop",
+  "appName": "Game Theory Loop",
+  "webDir": "app",
+  "android": { "allowMixedContent": false }
+}
